@@ -8,7 +8,7 @@ a {
   color: #7ccf7c;
 }
 
-/* Empezamos a cambiar las clases */
+/* Empezamos a cambiar las clases, aquí el menú de navegación */
 .menu__lista {
   display: flex;
   justify-content: center;
