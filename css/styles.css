@@ -5,7 +5,13 @@
   --color-primario: #7ccf7c;
 }
 
-
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-fondo: #1f1f1f;
+    --color-texto: #ececec;
+    --color-primario: #7ccf7c;
+  }
+}
 
 
 body {
