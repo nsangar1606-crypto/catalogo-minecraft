@@ -48,3 +48,9 @@ a {
 /* Añadimos margen entre el borde y el contenido. 1 rem (16 px) 2 rem (32 px)*/
   padding: 1rem 2rem;
 }
+
+/* Empezamos cambios en el contenido principal */
+.contenido {
+  /* Misma idea que la cabecera */
+  padding: 1rem 2rem;
+}
