@@ -22,5 +22,6 @@ a {
 
 /* Cambiamos ya los enlaces del menú de navegación*/
 .menu__enlace {
+/* Quitamos las lineas que subrayan los enlaces */
   text-decoration: none;
 }
