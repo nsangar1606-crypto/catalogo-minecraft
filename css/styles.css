@@ -63,3 +63,15 @@ a {
   Ahora el margin lo que hace es que el 0 (arriba y abajo), y el auto (izquierda y derecha)
   con el auto, el navegador reparte el espacio sobrante a partes iguales a los dos lados. */
 }
+
+/* Aplicamos las siguientes reglas a las 3 criaturas a la vez, separandolo con comas.
+  En resumen, creamos un borde que tiene grosor y color, usamos padding para evitar que
+  el contenido choque con el borde, y usamos el margin para crear espacio externo debajo
+  de cada tarjeta */
+.criatura1,
+.criatura2,
+.criatura3 {
+  padding: 1rem;
+  border: 3px solid #7ccf7c;
+  margin-bottom: 1.5rem;
+}
