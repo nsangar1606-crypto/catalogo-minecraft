@@ -1,15 +1,15 @@
 /* Modo claro */
 :root {
-  --color-fondo: #f4f1ea;
+  --color-fondo: #f3eede;
   --color-texto: #1f1f1f;
-  --color-primario: #2e6b1f;
+  --color-primario: #7a3e06;
 }
 
 /* Modo oscuro */
 @media (prefers-color-scheme: dark) {
   :root {
     --color-fondo: #1f1f1f;
-    --color-texto: #ececec;
+    --color-texto: #f0e9d6;
     --color-primario: #7ccf7c;
   }
 }
