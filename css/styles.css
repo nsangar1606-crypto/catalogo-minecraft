@@ -25,3 +25,10 @@ a {
 /* Quitamos las lineas que subrayan los enlaces */
   text-decoration: none;
 }
+
+/* Regla, basicamente lo que hacemos aqui es que cuando pase el ratón el botón cambie 
+(se subraya cuando esta el ratón encima), porque hemos eliminado el subrayado que aparecen en los enlaces
+*/
+.menu__enlace:hover {
+  text-decoration: underline;
+}
