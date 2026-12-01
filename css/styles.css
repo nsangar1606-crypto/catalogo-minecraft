@@ -75,3 +75,9 @@ a {
   border: 3px solid #7ccf7c;
   margin-bottom: 1.5rem;
 }
+
+/* Modificaciones de las imagenes de cada tarjeta */
+img {
+  max-width: 100%;
+  height: auto;
+}
