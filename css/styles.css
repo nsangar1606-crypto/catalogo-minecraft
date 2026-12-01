@@ -100,7 +100,7 @@ img {
 }
 
 /* Modificaciones del trailer, adaptandolo para móviles*/
-.trailer_video {
+.trailer__video {
   width: 100%;
   height: auto;
   aspect-ratio: 16 / 9;
