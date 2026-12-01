@@ -2,7 +2,7 @@
 :root {
   --color-fondo: #1f1f1f;
   --color-texto: #ececec;
-  --color-primario: #7ccf7c;
+  --color-primario: #436a43;
 }
 
 @media (prefers-color-scheme: dark) {
