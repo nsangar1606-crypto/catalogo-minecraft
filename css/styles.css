@@ -13,5 +13,8 @@ a {
   display: flex;
   justify-content: center;
   /* espaciado entre las listas del menú */
-  gap: 1.5rem; 
+  gap: 1.5rem;
+  /* quitar los puntos de las listas del menú */
+  list-style: none;
+
 }
