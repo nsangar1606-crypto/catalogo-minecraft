@@ -1,10 +1,11 @@
-
+/* Modo claro */
 :root {
   --color-fondo: #1f1f1f;
   --color-texto: #ececec;
-  --color-primario: #436a43;
+  --color-primario: #2e6b1f;
 }
 
+/* Modo oscuro */
 @media (prefers-color-scheme: dark) {
   :root {
     --color-fondo: #1f1f1f;
