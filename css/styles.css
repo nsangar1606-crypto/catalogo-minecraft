@@ -19,3 +19,8 @@ a {
   /* quitamos el espaciado entre el contenido y el borde (aquí apenas se nota)*/
   padding: 0;
 }
+
+/* Cambiamos ya los enlaces del menú de navegación*/
+.menu__enlace {
+  text-decoration: none;
+}
