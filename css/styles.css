@@ -7,3 +7,11 @@ color: #ececec;
 a {
   color: #7ccf7c;
 }
+
+/* Empezamos a cambiar las clases */
+.menu__lista {
+  display: flex;
+  justify-content: center;
+  /* espaciado entre las listas del menú */
+  gap: 1.5rem; 
+}
