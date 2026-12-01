@@ -1,11 +1,21 @@
+
+:root {
+  --color-fondo: #1f1f1f;
+  --color-texto: #ececec;
+  --color-primario: #7ccf7c;
+}
+
+
+
+
 body {
-  background-color: #1f1f1f;
-color: #ececec;
+  background-color: var(--color-fondo);
+color:var(--color-texto);
 }
 
 /* Cambios en el selector la etiqueta (los enlaces generales)*/
 a {
-  color: #7ccf7c;
+  color: var(--color-primario);
 }
 
 /* Empezamos a cambiar las clases, aquí el menú de navegación */
@@ -35,7 +45,7 @@ a {
 
 /* Misma regla de antes, pero para los que navegan por teclado*/
 .menu__enlace:focus-visible {
-  outline: 3px solid #7ccf7c;
+  outline: 3px solid var(--color-primario);
   outline-offset: 4px;
 }
 
@@ -72,7 +82,7 @@ a {
 .criatura2,
 .criatura3 {
   padding: 1rem;
-  border: 3px solid #7ccf7c;
+  border: 3px solid var(--color-primario);
   margin-bottom: 1.5rem;
 }
 
