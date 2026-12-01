@@ -62,7 +62,7 @@ a {
   justify-content: space-between;
   /* alineamos los items al centro */
   align-items: center;
-/* Añadimos margen entre el borde y el contenido. 1 rem (16 px) 2 rem (32 px)*/
+/* Añadimos relleno entre el borde y el contenido. 1 rem (16 px) 2 rem (32 px)*/
   padding: 1rem 2rem;
 }
 
