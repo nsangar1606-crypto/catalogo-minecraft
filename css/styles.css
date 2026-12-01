@@ -32,3 +32,9 @@ a {
 .menu__enlace:hover {
   text-decoration: underline;
 }
+
+/* Misma regla de antes, pero para los que navegan por teclado*/
+.menu__enlace:focus-visible {
+  outline: 3px solid #7ccf7c;
+  outline-offset: 4px;
+}
