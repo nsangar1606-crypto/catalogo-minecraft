@@ -16,5 +16,6 @@ a {
   gap: 1.5rem;
   /* quitar los puntos de las listas del menú */
   list-style: none;
-
+  /* quitamos el espaciado entre el contenido y el borde (aquí apenas se nota)*/
+  padding: 0;
 }
