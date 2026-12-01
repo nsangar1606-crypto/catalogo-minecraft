@@ -53,4 +53,13 @@ a {
 .contenido {
   /* Misma idea que la cabecera */
   padding: 1rem 2rem;
+  /* Añadimos reglas para que cuando se vea desde una pantalla grande, no se expanda
+  todo el contenido */
+  max-width: 60rem;
+  margin: 0 auto;
+  /* Con las reglas anteriores lo que ocurre es que se pone un ancho máximo (960px)
+  en el caso de que la ventana sea más estrecha el contenido se adapta. Si es más ancha
+  no pasa de ahí (las limitaciones que hemos puesto).
+  Ahora el margin lo que hace es que el 0 (arriba y abajo), y el auto (izquierda y derecha)
+  con el auto, el navegador reparte el espacio sobrante a partes iguales a los dos lados. */
 }
