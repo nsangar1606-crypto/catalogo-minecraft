@@ -81,3 +81,10 @@ img {
   max-width: 100%;
   height: auto;
 }
+
+/* Modificaciones del trailer, adaptandolo para móviles*/
+.trailer_video {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
