@@ -3,6 +3,11 @@
   --color-fondo: #f3eede;
   --color-texto: #1f1f1f;
   --color-primario: #7a3e06;
+  /* Color del borde de cada tipo de criatura */
+  --color-pacifico: #3e7d3e;
+  --color-neutral: #b8860b;
+  --color-hostil: #b03a2e;
+  --color-jefe: #7b4fa2;
 }
 
 /* Modo oscuro */
@@ -11,6 +16,11 @@
     --color-fondo: #1f1f1f;
     --color-texto: #f0e9d6;
     --color-primario: #7ccf7c;
+    /* ...y en el modo oscuro */
+    --color-pacifico: #7ccf7c;
+    --color-neutral: #e3c25a;
+    --color-hostil: #e88b7d;
+    --color-jefe: #b892e6;
   }
 }
 
@@ -101,6 +111,27 @@ y aparece arriba para poder pulsarlo y saltar directo al contenido */
   padding: 1rem;
   border: 3px solid var(--color-primario);
   margin-bottom: 1.5rem;
+}
+
+/* Borde y fondo suave segun el tipo de cada tarjeta */
+.criatura--pacifico {
+  border-color: var(--color-pacifico);
+  background-color: color-mix(in srgb, var(--color-pacifico) 12%, var(--color-fondo));
+}
+
+.criatura--neutral {
+  border-color: var(--color-neutral);
+  background-color: color-mix(in srgb, var(--color-neutral) 12%, var(--color-fondo));
+}
+
+.criatura--hostil {
+  border-color: var(--color-hostil);
+  background-color: color-mix(in srgb, var(--color-hostil) 12%, var(--color-fondo));
+}
+
+.criatura--jefe {
+  border-color: var(--color-jefe);
+  background-color: color-mix(in srgb, var(--color-jefe) 12%, var(--color-fondo));
 }
 
 /* Modificaciones de las imagenes de cada tarjeta */
