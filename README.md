@@ -81,9 +81,53 @@ Cabe recalcar que esta tabla es para poder ver de forma más ordenada todos los 
 3. **En las fichas la navegación no lleva `aria-current`.** En las páginas de la raíz, el enlace de la página actual va marcado, pero las fichas no están en el menú y he decidido no utilizar `aria-current` porque en el caso de haberlo utilizado, marcaría en cualquiera de las fichas como "página actual" o "catálogo" cuando realmente no es así. 
 4. **Los nombres: traducidos con criterio.** Traducí al español los nombres de las criaturas (vaca, oveja, camello...), excepto los que la comunidad usa en inglés (Creeper, Enderman, Warden, Wither, Ender Dragon...).
 
+## La paleta de colores
+
+Todo el color del sitio vive en **variables CSS** en el `:root`: una sola vez para el modo claro, reescritas en el `@media (prefers-color-scheme: dark)` para el oscuro, que se activa solo según el sistema.
+
+| Variable | Modo claro | Modo oscuro | Para qué |
+|---|---|---|---|
+| `--color-fondo` | `#f3eede` | `#1f1f1f` | El fondo de todas las páginas |
+| `--color-texto` | `#1f1f1f` | `#f0e9d6` | El texto |
+| `--color-primario` | `#7a3e06` | `#7ccf7c` | El color de la casa: enlaces, botones, bordes, cabeceras de tabla, foco... |
+| `--color-pacifico` | `#3e7d3e` | `#7ccf7c` | Borde y tinte de las tarjetas pacíficas |
+| `--color-neutral` | `#b8860b` | `#e3c25a` | Borde y tinte de las neutrales |
+| `--color-hostil` | `#b03a2e` | `#e88b7d` | Borde y tinte de las hostiles, y campo inválido |
+| `--color-jefe` | `#7b4fa2` | `#b892e6` | Borde y tinte de los jefes |
+| `--color-codigo-fondo` | `#24211c` | `#141311` | Los bloques de código, con look de terminal |
+
+Los tintes de tipo salen de `color-mix` (mezclar el color del tipo con el fondo de la página), así se adaptan solos a cada modo.
+
+## Tipografías
+
+- **Títulos (h1, h2, h3):** *Pixelify Sans*, de Google Fonts;  fuente pixel con ese aire de juego, con acentos españoles y licencia libre (OFL).
+- **Cuerpo:** *Nunito* (400 y 700), redondeada y cómoda para leer.
+
+## Decisiones de diseño
+
+1. **Mobile-first de verdad.** La base del CSS es el móvil de 360 px, con dos puntos de ruptura: **640 px** (el catálogo se hace cuadrícula, el contenido y la cabecera recogen su padding ancho) y **768 px** (la ficha a dos columnas, títulos más grandes). Todos los `@media` juntos en una sección al final del CSS, como recomienda la teoría.
+2. **El catálogo cambia de columnas solo.** Con `repeat(auto-fill, minmax(260px, 1fr))` es el navegador quien calcula: 1 en móvil, 2 en tablet, 3 en escritorio. Los títulos ocupan el ancho completo y el espaciado lo pone el `gap`.
+3. **La ficha, distinta en escritorio.** Apilada en móvil; desde 768 px la imagen cruza a la izquierda la cabecera, los datos a la derecha y las secciones a ancho completo.
+4. **La tabla comparativa en el móvil: filas como tarjetas.** A 360 px cinco columnas no caben, así que cada fila se convierte en una tarjeta: los `td` llevan `data-etiqueta` con el texto de su cabecera, el `thead` se oculta y cada dato se etiqueta con `content: attr(data-etiqueta)`. Desde 640 px todo vuelve a ser tabla con `revert`. El `caption` se mantiene siempre.
+5. **La cabecera es un bloque de tierra.** La imagen del bloque de fondo, oscurecida sin editarla con `background-blend-mode: multiply` para que el texto claro cumpla contraste. Apilada en móvil, en fila desde 640 px.
+6. **Cero desplazamiento horizontal a 360 px**, revisado página por página: campos con `box-sizing`, imágenes con `max-width`, menú con `flex-wrap`, cabecera apilada y tabla en tarjetas.
+
+## Capturas
+
+![La portada en un móvil de 360 px, modo claro](capturas/captura_index_movil_claro.png)
+
+![El catálogo en escritorio y modo oscuro: la cuadrícula reparte las criaturas en columnas y cada tipo lleva su color](capturas/captura_catalogo_escritorio_oscuro.png)
+
+![La ficha del Creeper en móvil y modo oscuro, con los datos en su caja y la tabla de botines](capturas/captura_ficha_creeper_movil_oscuro.png)
+
+![La comparativa en móvil y modo oscuro: cada fila se convierte en una tarjeta con sus datos etiquetados](capturas/captura_comparativa_movil_oscuro.png)
+
+![La comparativa en escritorio y modo claro: la tabla de verdad con su cabecera de color](capturas/captura_comparativa_escritorio_claro.png)
+
+
 ## Validación
 
-He pasado las 8 páginas del sitio por el validador HTML del W3C ([validator.w3.org](https://validator.w3.org)), subiendo cada fichero desde el disco local.
+He pasado las 8 páginas del sitio por el validador HTML del W3C ([validator.w3.org](https://validator.w3.org)), subiendo cada fichero desde el disco local: al cerrar la fase 1 y de nuevo al final de la fase 2, tras todos los cambios de clases y estructura.
 
 | Página | Resultado |
 |---|---|
@@ -96,7 +140,16 @@ He pasado las 8 páginas del sitio por el validador HTML del W3C ([validator.w3.
 | fichas/axolotl.html | sin errores |
 | fichas/ender-dragon.html | sin errores |
 
-Hubo un único aviso en el index.html que se ha corregido con éxito total.
+La hoja de estilos pasó por el [validador de CSS del W3C](https://jigsaw.w3.org/css-validator/) (subiendo el fichero, porque el sitio aún no estaba publicado): **0 errores**, con 3 avisos por usar `var()`, el validador no comprueba estáticamente las variables CSS, justamente lo que se busca al definirlas. En este caso los avisos están justificados.
+
+## Accesibilidad
+
+Analicé 4 páginas con **Lighthouse** (index, ficha del Creeper, propuesta y comparativa): **100 en Accesibilidad, Buenas prácticas y SEO en todas**, sin una sola auditoría de accesibilidad fallida. No hubo nada que corregir a raíz del análisis, ya que los fallos que sí hubo aparecieron durante la fase y se cazaron en caliente: los tres enlaces de salto rotos, un `</time>` sin cerrar y el foco del menú que no se veía sobre la banda de tierra.
+
+## Lo que me ha aportado separar el contenido de la presentación
+
+El color primario me dio la mejor prueba: lo cambié **dos veces** durante la fase (los commits «Indecision de colores» y «Cambiamos el color primario del modo claro, porque sino no se va a ver» lo cuentan) y cada cambio fue tocar **una línea** del `styles.css` el valor de `--color-primario` para que se aplicara solo en las 8 páginas: enlaces, botón, bordes de tarjetas, cabeceras de tabla, foco... sin abrir ni un solo HTML. Eso es exactamente lo que aporta separar el contenido de la presentación.
+
 
 ## Créditos y atribución
 
