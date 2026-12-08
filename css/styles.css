@@ -11,6 +11,9 @@
   /* Tipografias del sitio: pixel para titulos, redondeada para el texto */
   --fuente-titulos: "Pixelify Sans", sans-serif;
   --fuente-texto: "Nunito", sans-serif;
+  /* Fondo de los bloques de codigo, estilo terminal */
+  --color-codigo-fondo: #24211c;
+  --color-codigo-texto: #f0e9d6;
 }
 
 /* Modo oscuro */
@@ -24,6 +27,8 @@
     --color-neutral: #e3c25a;
     --color-hostil: #e88b7d;
     --color-jefe: #b892e6;
+    --color-codigo-fondo: #141311;
+    --color-codigo-texto: #f0e9d6;
   }
 }
 
@@ -374,6 +379,26 @@ img {
 .ficha__tabla thead th {
   background-color: var(--color-primario);
   color: var(--color-fondo);
+}
+
+/* Los bloques de codigo, con look de terminal */
+.contenido__codigo {
+  background-color: var(--color-codigo-fondo);
+  color: var(--color-codigo-texto);
+  border: 2px solid var(--color-primario);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  overflow-x: auto;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+/* El codigo suelto dentro de los parrafos, como una pastilla */
+.contenido__texto code {
+  background-color: color-mix(in srgb, var(--color-primario) 15%, transparent);
+  padding: 0.1rem 0.3rem;
+  border-radius: 0.25rem;
+  font-size: 0.9em;
 }
 
 /* El pie, una banda tintada en el borde inferior */
