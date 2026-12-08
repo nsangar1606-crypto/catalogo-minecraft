@@ -140,12 +140,13 @@ y aparece arriba para poder pulsarlo y saltar directo al contenido */
   gap: 0.5rem;
   /* alineamos los items al centro */
   align-items: center;
-  /* El bloque de tierra, visto por su parte de abajo y oscurecido
-  con blend-mode para que el texto claro cumpla contraste */
+  /* El bloque de tierra, visto por su parte de abajo. La capa de color del
+  blend es un gris medio: al multiplicar deja la tierra a un ~40% de brillo,
+  como los menus del juego, y el texto claro cumple contraste */
   background-image: url("../assets/img/dirt_block.jpg");
   background-size: cover;
   background-position: center bottom;
-  background-color: var(--color-codigo-fondo);
+  background-color: #6b6b6b;
   background-blend-mode: multiply;
 /* Añadimos relleno entre el borde y el contenido (el extra vuelve en pantallas anchas) */
   padding: 1rem;
