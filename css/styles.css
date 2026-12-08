@@ -166,6 +166,11 @@ img {
 }
 
 /* La tabla comparativa en movil: cada fila se convierte en una tarjeta */
+.comparativa caption {
+  padding-bottom: 0.5rem;
+  font-weight: bold;
+}
+
 .comparativa thead {
   display: none;
 }
@@ -318,10 +323,31 @@ img {
 
 /* A partir de 640 px la comparativa vuelve a ser una tabla de verdad */
 @media (width >= 640px) {
+  .comparativa { border-collapse: collapse; }
   .comparativa thead { display: revert; }
   .comparativa tr { display: revert; padding: 0; border: 0; margin: 0; background: revert; }
-  .comparativa tbody th { display: revert; font-size: 1rem; margin: 0; text-align: revert; }
+  .comparativa tbody th { display: revert; font-size: 1rem; margin: 0; }
   .comparativa td { display: revert; justify-content: normal; gap: 0; }
   .comparativa td::before { content: none; }
   .comparativa tfoot td:nth-of-type(1) { display: revert; }
+
+  /* Celdas ordenadas, con su borde y el texto a la izquierda */
+  .comparativa th,
+  .comparativa td {
+    border: 1px solid var(--color-primario);
+    padding: 0.5rem 0.75rem;
+    text-align: left;
+  }
+
+  /* La cabecera de columnas, en color primario */
+  .comparativa thead th {
+    background-color: var(--color-primario);
+    color: var(--color-fondo);
+  }
+
+  /* La fila de resumen, destacada */
+  .comparativa tfoot {
+    background-color: color-mix(in srgb, var(--color-primario) 12%, var(--color-fondo));
+    font-weight: bold;
+  }
 }
