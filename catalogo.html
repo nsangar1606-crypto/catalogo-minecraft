@@ -9,209 +9,200 @@
 </head>
 
 <body>
-    <a href="#main">Ir al contenido principal</a>
-    <header>
-        <p><a href="index.html">Catálogo de Mobs de Minecraft</a></p>
-        <nav aria-label="Navegación principal">
-            <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="catalogo.html" aria-current="page">Mobs</a></li>
-                <li><a href="comparativa.html">Comparativa</a></li>
-                <li><a href="sobre-los-datos.html">Sobre los datos</a></li>
-                <li><a href="propuesta.html">Propuesta</a></li>
+    <a class="enlace-salto" href="#main">Ir al contenido principal</a>
+    <header class="cabecera">
+        <p><a class="cabecera__titulo" href="index.html">Catálogo de Mobs de Minecraft</a></p>
+        <nav class="menu" aria-label="Navegación principal">
+            <ul class="menu__lista">
+                <li><a class="menu__enlace" href="index.html">Inicio</a></li>
+                <li><a class="menu__enlace" href="catalogo.html" aria-current="page">Mobs</a></li>
+                <li><a class="menu__enlace" href="comparativa.html">Comparativa</a></li>
+                <li><a class="menu__enlace" href="sobre-los-datos.html">Sobre los datos</a></li>
+                <li><a class="menu__enlace" href="propuesta.html">Propuesta</a></li>
             </ul>
         </nav>
     </header>
-    <main id="main">
-        <h1>El catálogo de criaturas</h1>
-        <p>Las 15 criaturas seleccionadas del catálogo, con datos reales de la API Astroworld y agrupadas por su comportamiento: pacíficas, neutrales, hostiles y jefes.</p>    
-    
-        <h2>Pacíficos</h2>
+    <main id="main" class="contenido">
+        <h1 class="contenido__titulo">El catálogo de criaturas</h1>
+        <p class="contenido__introduccion">Las 15 criaturas seleccionadas del catálogo, con datos reales de la API Astroworld y agrupadas por su comportamiento: pacíficas, neutrales, hostiles y jefes.</p>
 
-        <article>
-            <h3>Vaca</h3>
-            <img src="./assets/img/mob-cow.png" alt="Vaca de Minecraft" width="300" height="327">
-            <dl>
-                <dt>Tipo:</dt> <dd>Pacífico</dd>
-                <dt>Salud:</dt> <dd>10 HP</dd>
-                <dt>Daño:</dt> <dd>0 puntos (dificultad fácil, normal y difícil)</dd>
-                <dt>Experiencia:</dt> <dd> Mínimo 1, Máximo 3 XP</dd>
+        <h2 class="contenido__subtitulo">Pacíficos</h2>
+
+        <article class="criatura criatura--pacifico">
+            <h3 class="criatura__titulo">Vaca</h3>
+            <img class="criatura__imagen" src="./assets/img/mob-cow.png" alt="Vaca de Minecraft" width="300" height="327">
+            <dl class="criatura__datos">
+                <dt class="criatura__etiqueta">Tipo:</dt> <dd class="criatura__valor">Pacífico</dd>
+                <dt class="criatura__etiqueta">Salud:</dt> <dd class="criatura__valor">10 HP</dd>
+                <dt class="criatura__etiqueta">Daño:</dt> <dd class="criatura__valor">0 puntos (dificultad fácil, normal y difícil)</dd>
+                <dt class="criatura__etiqueta">Experiencia:</dt> <dd class="criatura__valor"> Mínimo 1, Máximo 3 XP</dd>
             </dl>
         </article>
 
-        <article>
-            <h3>Oveja</h3>
-            <img src="./assets/img/mob-sheep.png" alt="Oveja de Minecraft" width="300" height="350">
-            <dl>
-                <dt>Tipo:</dt> <dd>Pacífico</dd>
-                <dt>Salud:</dt> <dd>8 HP</dd>
-                <dt>Daño:</dt> <dd>0 puntos (dificultad fácil, normal y difícil)</dd>
-                <dt>Experiencia:</dt> <dd> Mínimo 1, Máximo 3 XP</dd>
+        <article class="criatura criatura--pacifico">
+            <h3 class="criatura__titulo">Oveja</h3>
+            <img class="criatura__imagen" src="./assets/img/mob-sheep.png" alt="Oveja de Minecraft" width="300" height="350">
+            <dl class="criatura__datos">
+                <dt class="criatura__etiqueta">Tipo:</dt> <dd class="criatura__valor">Pacífico</dd>
+                <dt class="criatura__etiqueta">Salud:</dt> <dd class="criatura__valor">8 HP</dd>
+                <dt class="criatura__etiqueta">Daño:</dt> <dd class="criatura__valor">0 puntos (dificultad fácil, normal y difícil)</dd>
+                <dt class="criatura__etiqueta">Experiencia:</dt> <dd class="criatura__valor"> Mínimo 1, Máximo 3 XP</dd>
             </dl>
         </article>
 
-        <article>
-            <h3>Camello</h3>
-            <img src="./assets/img/mob-camel.png" alt="Camello de Minecraft" width="400" height="400">
-            <dl>
-                <dt>Tipo:</dt> <dd>Pacífico</dd>
-                <dt>Salud:</dt> <dd>32 HP</dd>
-                <dt>Daño:</dt> <dd>0 puntos (dificultad fácil, normal y difícil)</dd>
-                <dt>Experiencia:</dt> <dd> Mínimo 1, Máximo 3 XP</dd>
+        <article class="criatura criatura--pacifico">
+            <h3 class="criatura__titulo">Camello</h3>
+            <img class="criatura__imagen" src="./assets/img/mob-camel.png" alt="Camello de Minecraft" width="400" height="400">
+            <dl class="criatura__datos">
+                <dt class="criatura__etiqueta">Tipo:</dt> <dd class="criatura__valor">Pacífico</dd>
+                <dt class="criatura__etiqueta">Salud:</dt> <dd class="criatura__valor">32 HP</dd>
+                <dt class="criatura__etiqueta">Daño:</dt> <dd class="criatura__valor">0 puntos (dificultad fácil, normal y difícil)</dd>
+                <dt class="criatura__etiqueta">Experiencia:</dt> <dd class="criatura__valor"> Mínimo 1, Máximo 3 XP</dd>
             </dl>
         </article>
 
-        <article>
-            <h3><a href="fichas/axolotl.html">Axolotl</a></h3>
-            <img src="./assets/img/mob-axolotl.png" alt="Axolotl de Minecraft" width="400" height="315">
-            <dl>
-                <dt>Tipo:</dt> <dd>Pacífico</dd>
-                <dt>Salud:</dt> <dd>14 HP</dd>
-                <dt>Daño:</dt> <dd>2 puntos (dificultad fácil, normal y difícil)</dd>
-                <dt>Experiencia:</dt> <dd> Mínimo 1, Máximo 3 XP</dd>
+        <article class="criatura criatura--pacifico">
+            <h3 class="criatura__titulo"><a class="criatura__enlace" href="fichas/axolotl.html">Axolotl</a></h3>
+            <img class="criatura__imagen" src="./assets/img/mob-axolotl.png" alt="Axolotl de Minecraft" width="400" height="315">
+            <dl class="criatura__datos">
+                <dt class="criatura__etiqueta">Tipo:</dt> <dd class="criatura__valor">Pacífico</dd>
+                <dt class="criatura__etiqueta">Salud:</dt> <dd class="criatura__valor">14 HP</dd>
+                <dt class="criatura__etiqueta">Daño:</dt> <dd class="criatura__valor">2 puntos (dificultad fácil, normal y difícil)</dd>
+                <dt class="criatura__etiqueta">Experiencia:</dt> <dd class="criatura__valor"> Mínimo 1, Máximo 3 XP</dd>
             </dl>
         </article>
 
-        <h2>Neutrales</h2>
+        <h2 class="contenido__subtitulo">Neutrales</h2>
 
-        <article>
-            <h3>Enderman</h3>
-            <img src="./assets/img/mob-enderman.png" alt="Enderman de Minecraft" width="544" height="544">
-
-            <dl>
-                <dt>Tipo:</dt> <dd>Neutral</dd>
-                <dt>Salud:</dt> <dd>40 HP</dd>
-                <dt>Daño:</dt> <dd>4 puntos (fácil), 7 puntos (normal), 11 puntos (difícil)</dd>
-                <dt>Experiencia:</dt> <dd> Mínimo 5, Máximo 5 XP</dd>
+        <article class="criatura criatura--neutral">
+            <h3 class="criatura__titulo">Enderman</h3>
+            <img class="criatura__imagen" src="./assets/img/mob-enderman.png" alt="Enderman de Minecraft" width="544" height="544">
+            <dl class="criatura__datos">
+                <dt class="criatura__etiqueta">Tipo:</dt> <dd class="criatura__valor">Neutral</dd>
+                <dt class="criatura__etiqueta">Salud:</dt> <dd class="criatura__valor">40 HP</dd>
+                <dt class="criatura__etiqueta">Daño:</dt> <dd class="criatura__valor">4 puntos (fácil), 7 puntos (normal), 11 puntos (difícil)</dd>
+                <dt class="criatura__etiqueta">Experiencia:</dt> <dd class="criatura__valor"> Mínimo 5, Máximo 5 XP</dd>
             </dl>
         </article>
 
-        <article>
-            <h3>Abeja</h3>
-            <img src="./assets/img/mob-bee.png" alt="Abeja de Minecraft" width="150" height="150">
-
-            <dl>
-                <dt>Tipo:</dt> <dd>Neutral</dd>
-                <dt>Salud:</dt> <dd>10 HP</dd>
-                <dt>Daño:</dt> <dd>2 puntos (fácil), 2 puntos (normal), 3 puntos (difícil)</dd>
-                <dt>Experiencia:</dt> <dd> Mínimo 1, Máximo 3 XP</dd>
+        <article class="criatura criatura--neutral">
+            <h3 class="criatura__titulo">Abeja</h3>
+            <img class="criatura__imagen" src="./assets/img/mob-bee.png" alt="Abeja de Minecraft" width="150" height="150">
+            <dl class="criatura__datos">
+                <dt class="criatura__etiqueta">Tipo:</dt> <dd class="criatura__valor">Neutral</dd>
+                <dt class="criatura__etiqueta">Salud:</dt> <dd class="criatura__valor">10 HP</dd>
+                <dt class="criatura__etiqueta">Daño:</dt> <dd class="criatura__valor">2 puntos (fácil), 2 puntos (normal), 3 puntos (difícil)</dd>
+                <dt class="criatura__etiqueta">Experiencia:</dt> <dd class="criatura__valor"> Mínimo 1, Máximo 3 XP</dd>
             </dl>
         </article>
 
-        <h2>Hostiles</h2>
+        <h2 class="contenido__subtitulo">Hostiles</h2>
 
-        <article>
-            <h3>Zombie</h3>
-            <img src="./assets/img/mob-zombie.png" alt="Zombie de Minecraft" width="300" height="501">
-
-            <dl>
-                <dt>Tipo:</dt> <dd>Hostil</dd>
-                <dt>Salud:</dt> <dd>20 HP</dd>
-                <dt>Daño:</dt> <dd>2 puntos (fácil), 3 puntos (normal), 4 puntos (difícil)</dd>
-                <dt>Experiencia:</dt> <dd> Mínimo 5, Máximo 5 XP</dd>
+        <article class="criatura criatura--hostil">
+            <h3 class="criatura__titulo">Zombie</h3>
+            <img class="criatura__imagen" src="./assets/img/mob-zombie.png" alt="Zombie de Minecraft" width="300" height="501">
+            <dl class="criatura__datos">
+                <dt class="criatura__etiqueta">Tipo:</dt> <dd class="criatura__valor">Hostil</dd>
+                <dt class="criatura__etiqueta">Salud:</dt> <dd class="criatura__valor">20 HP</dd>
+                <dt class="criatura__etiqueta">Daño:</dt> <dd class="criatura__valor">2 puntos (fácil), 3 puntos (normal), 4 puntos (difícil)</dd>
+                <dt class="criatura__etiqueta">Experiencia:</dt> <dd class="criatura__valor"> Mínimo 5, Máximo 5 XP</dd>
             </dl>
         </article>
 
-        <article>
-            <h3>Esqueleto</h3>
-            <img src="./assets/img/mob-skeleton.png" alt="Esqueleto de Minecraft" width="200" height="370">
-
-            <dl>
-                <dt>Tipo:</dt> <dd>Hostil</dd>
-                <dt>Salud:</dt> <dd>20 HP</dd>
-                <dt>Daño:</dt> <dd>2 puntos (fácil), 3 puntos (normal), 4 puntos (difícil)</dd>
-                <dt>Experiencia:</dt> <dd> Mínimo 5, Máximo 5 XP</dd>
+        <article class="criatura criatura--hostil">
+            <h3 class="criatura__titulo">Esqueleto</h3>
+            <img class="criatura__imagen" src="./assets/img/mob-skeleton.png" alt="Esqueleto de Minecraft" width="200" height="370">
+            <dl class="criatura__datos">
+                <dt class="criatura__etiqueta">Tipo:</dt> <dd class="criatura__valor">Hostil</dd>
+                <dt class="criatura__etiqueta">Salud:</dt> <dd class="criatura__valor">20 HP</dd>
+                <dt class="criatura__etiqueta">Daño:</dt> <dd class="criatura__valor">2 puntos (fácil), 3 puntos (normal), 4 puntos (difícil)</dd>
+                <dt class="criatura__etiqueta">Experiencia:</dt> <dd class="criatura__valor"> Mínimo 5, Máximo 5 XP</dd>
             </dl>
         </article>
 
-        <article>
-            <h3><a href="fichas/creeper.html">Creeper</a></h3>
-            <img src="./assets/img/mob-creeper.png" alt="Creeper de Minecraft" width="256" height="523">
-
-            <dl>
-                <dt>Tipo:</dt> <dd>Hostil</dd>
-                <dt>Salud:</dt> <dd>20 HP</dd>
-                <dt>Daño:</dt> <dd>22 puntos (fácil), 43 puntos (normal), 64 puntos (difícil)</dd>
-                <dt>Experiencia:</dt> <dd> Mínimo 5, Máximo 5 XP</dd>
+        <article class="criatura criatura--hostil">
+            <h3 class="criatura__titulo"><a class="criatura__enlace" href="fichas/creeper.html">Creeper</a></h3>
+            <img class="criatura__imagen" src="./assets/img/mob-creeper.png" alt="Creeper de Minecraft" width="256" height="523">
+            <dl class="criatura__datos">
+                <dt class="criatura__etiqueta">Tipo:</dt> <dd class="criatura__valor">Hostil</dd>
+                <dt class="criatura__etiqueta">Salud:</dt> <dd class="criatura__valor">20 HP</dd>
+                <dt class="criatura__etiqueta">Daño:</dt> <dd class="criatura__valor">22 puntos (fácil), 43 puntos (normal), 64 puntos (difícil)</dd>
+                <dt class="criatura__etiqueta">Experiencia:</dt> <dd class="criatura__valor"> Mínimo 5, Máximo 5 XP</dd>
             </dl>
         </article>
 
-        <article>
-            <h3>Evocador</h3>
-            <img src="./assets/img/mob-evoker.png" alt="Evocador de Minecraft" width="200" height="401">
-
-            <dl>
-                <dt>Tipo:</dt> <dd>Hostil</dd>
-                <dt>Salud:</dt> <dd>24 HP</dd>
-                <dt>Daño:</dt> <dd>4 puntos (fácil), 6 puntos (normal), 9 puntos (difícil)</dd>
-                <dt>Experiencia:</dt> <dd> Mínimo 10, Máximo 10 XP</dd>
+        <article class="criatura criatura--hostil">
+            <h3 class="criatura__titulo">Evocador</h3>
+            <img class="criatura__imagen" src="./assets/img/mob-evoker.png" alt="Evocador de Minecraft" width="200" height="401">
+            <dl class="criatura__datos">
+                <dt class="criatura__etiqueta">Tipo:</dt> <dd class="criatura__valor">Hostil</dd>
+                <dt class="criatura__etiqueta">Salud:</dt> <dd class="criatura__valor">24 HP</dd>
+                <dt class="criatura__etiqueta">Daño:</dt> <dd class="criatura__valor">4 puntos (fácil), 6 puntos (normal), 9 puntos (difícil)</dd>
+                <dt class="criatura__etiqueta">Experiencia:</dt> <dd class="criatura__valor"> Mínimo 10, Máximo 10 XP</dd>
             </dl>
         </article>
 
-        <article>
-            <h3>Guardián Anciano</h3>
-            <img src="./assets/img/mob-elder-guardian.png" alt="Guardián Anciano de Minecraft" width="300" height="218">
-
-            <dl>
-                <dt>Tipo:</dt> <dd>Hostil</dd>
-                <dt>Salud:</dt> <dd>80 HP</dd>
-                <dt>Daño:</dt> <dd>5 puntos (fácil), 8 puntos (normal), 12 puntos (difícil)</dd>
-                <dt>Experiencia:</dt> <dd> Mínimo 10, Máximo 10 XP</dd>
+        <article class="criatura criatura--hostil">
+            <h3 class="criatura__titulo">Guardián Anciano</h3>
+            <img class="criatura__imagen" src="./assets/img/mob-elder-guardian.png" alt="Guardián Anciano de Minecraft" width="300" height="218">
+            <dl class="criatura__datos">
+                <dt class="criatura__etiqueta">Tipo:</dt> <dd class="criatura__valor">Hostil</dd>
+                <dt class="criatura__etiqueta">Salud:</dt> <dd class="criatura__valor">80 HP</dd>
+                <dt class="criatura__etiqueta">Daño:</dt> <dd class="criatura__valor">5 puntos (fácil), 8 puntos (normal), 12 puntos (difícil)</dd>
+                <dt class="criatura__etiqueta">Experiencia:</dt> <dd class="criatura__valor"> Mínimo 10, Máximo 10 XP</dd>
             </dl>
         </article>
 
-        <article>
-            <h3>Piglin Bruto</h3>
-            <img src="./assets/img/mob-piglin-brute.png" alt="Piglin Bruto de Minecraft" width="300" height="483">
-            <dl>
-                <dt>Tipo:</dt> <dd>Hostil</dd>
-                <dt>Salud:</dt> <dd>50 HP</dd>
-                <dt>Daño:</dt> <dd>7 puntos (fácil), 13 puntos (normal), 19 puntos (difícil)</dd>
-                <dt>Experiencia:</dt> <dd> Mínimo 20, Máximo 20 XP</dd>
+        <article class="criatura criatura--hostil">
+            <h3 class="criatura__titulo">Piglin Bruto</h3>
+            <img class="criatura__imagen" src="./assets/img/mob-piglin-brute.png" alt="Piglin Bruto de Minecraft" width="300" height="483">
+            <dl class="criatura__datos">
+                <dt class="criatura__etiqueta">Tipo:</dt> <dd class="criatura__valor">Hostil</dd>
+                <dt class="criatura__etiqueta">Salud:</dt> <dd class="criatura__valor">50 HP</dd>
+                <dt class="criatura__etiqueta">Daño:</dt> <dd class="criatura__valor">7 puntos (fácil), 13 puntos (normal), 19 puntos (difícil)</dd>
+                <dt class="criatura__etiqueta">Experiencia:</dt> <dd class="criatura__valor"> Mínimo 20, Máximo 20 XP</dd>
             </dl>
         </article>
 
-        <article>
-            <h3>Warden</h3>
-            <img src="./assets/img/mob-warden.png" alt="Warden de Minecraft" width="300" height="480">
-            <dl>
-                <dt>Tipo:</dt> <dd>Hostil</dd>
-                <dt>Salud:</dt> <dd>500 HP</dd>
-                <dt>Daño:</dt> <dd>16 puntos (fácil), 30 puntos (normal), 45 puntos (difícil)</dd>
-                <dt>Experiencia:</dt> <dd> Mínimo 5, Máximo 5 XP</dd>
+        <article class="criatura criatura--hostil">
+            <h3 class="criatura__titulo">Warden</h3>
+            <img class="criatura__imagen" src="./assets/img/mob-warden.png" alt="Warden de Minecraft" width="300" height="480">
+            <dl class="criatura__datos">
+                <dt class="criatura__etiqueta">Tipo:</dt> <dd class="criatura__valor">Hostil</dd>
+                <dt class="criatura__etiqueta">Salud:</dt> <dd class="criatura__valor">500 HP</dd>
+                <dt class="criatura__etiqueta">Daño:</dt> <dd class="criatura__valor">16 puntos (fácil), 30 puntos (normal), 45 puntos (difícil)</dd>
+                <dt class="criatura__etiqueta">Experiencia:</dt> <dd class="criatura__valor"> Mínimo 5, Máximo 5 XP</dd>
             </dl>
         </article>
 
-        <h2>Jefes</h2>
+        <h2 class="contenido__subtitulo">Jefes</h2>
 
-        <article>
-            <h3>Wither</h3>
-            <img src="./assets/img/mob-wither.png" alt="Wither de Minecraft" width="300" height="300">
-
-            <dl>
-                <dt>Tipo:</dt> <dd>Jefe</dd>
-                <dt>Salud:</dt> <dd>300 HP</dd>
-                <dt>Daño:</dt> <dd>5 puntos (fácil), 8 puntos (normal), 12 puntos (difícil)</dd>
-                <dt>Experiencia:</dt> <dd> Mínimo 50, Máximo 50 XP</dd>
+        <article class="criatura criatura--jefe">
+            <h3 class="criatura__titulo">Wither</h3>
+            <img class="criatura__imagen" src="./assets/img/mob-wither.png" alt="Wither de Minecraft" width="300" height="300">
+            <dl class="criatura__datos">
+                <dt class="criatura__etiqueta">Tipo:</dt> <dd class="criatura__valor">Jefe</dd>
+                <dt class="criatura__etiqueta">Salud:</dt> <dd class="criatura__valor">300 HP</dd>
+                <dt class="criatura__etiqueta">Daño:</dt> <dd class="criatura__valor">5 puntos (fácil), 8 puntos (normal), 12 puntos (difícil)</dd>
+                <dt class="criatura__etiqueta">Experiencia:</dt> <dd class="criatura__valor"> Mínimo 50, Máximo 50 XP</dd>
             </dl>
         </article>
 
-        <article>
-            <h3><a href="fichas/ender-dragon.html">Ender Dragon</a></h3>
-            <img src="./assets/img/mob-ender-dragon.png" alt="Ender Dragon de Minecraft" width="500" height="304">
-            <dl>
-                <dt>Tipo:</dt> <dd>Jefe</dd>
-                <dt>Salud:</dt> <dd>200 HP</dd>
-                <dt>Daño:</dt> <dd>6 puntos (fácil), 10 puntos (normal), 15 puntos (difícil)</dd>
-                <dt>Experiencia:</dt> <dd> Mínimo 12 000, Máximo 12 000 XP</dd>
+        <article class="criatura criatura--jefe">
+            <h3 class="criatura__titulo"><a class="criatura__enlace" href="fichas/ender-dragon.html">Ender Dragon</a></h3>
+            <img class="criatura__imagen" src="./assets/img/mob-ender-dragon.png" alt="Ender Dragon de Minecraft" width="500" height="304">
+            <dl class="criatura__datos">
+                <dt class="criatura__etiqueta">Tipo:</dt> <dd class="criatura__valor">Jefe</dd>
+                <dt class="criatura__etiqueta">Salud:</dt> <dd class="criatura__valor">200 HP</dd>
+                <dt class="criatura__etiqueta">Daño:</dt> <dd class="criatura__valor">6 puntos (fácil), 10 puntos (normal), 15 puntos (difícil)</dd>
+                <dt class="criatura__etiqueta">Experiencia:</dt> <dd class="criatura__valor"> Mínimo 12 000, Máximo 12 000 XP</dd>
             </dl>
         </article>
 
     </main>
-    <footer>
-        <p> Datos de criaturas de: <a href="https://api.astroworldmc.com">Powered by Astroworld API</a></p>
-        <p><a href="https://github.com/nsangar1606-crypto/catalogo-minecraft"> Repositorio del proyecto</a></p>
+    <footer class="pie">
+        <p class="pie__texto"> Datos de criaturas de: <a class="pie__enlace" href="https://api.astroworldmc.com">Powered by Astroworld API</a></p>
+        <p class="pie__texto"><a class="pie__enlace" href="https://github.com/nsangar1606-crypto/catalogo-minecraft"> Repositorio del proyecto</a></p>
     </footer>
 </body>
 </html>
-
