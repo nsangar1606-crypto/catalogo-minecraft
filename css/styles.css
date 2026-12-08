@@ -134,6 +134,24 @@ y aparece arriba para poder pulsarlo y saltar directo al contenido */
   background-color: color-mix(in srgb, var(--color-jefe) 12%, var(--color-fondo));
 }
 
+/* La cuadricula del catalogo: las tarjetas se reparten segun el ancho */
+.catalogo {
+  display: grid;
+  gap: 1.5rem;
+}
+
+/* Los titulos y textos ocupan el ancho completo de la cuadricula */
+.catalogo > .contenido__titulo,
+.catalogo > .contenido__introduccion,
+.catalogo > .contenido__subtitulo {
+  grid-column: 1 / -1;
+}
+
+/* El espaciado dentro de la cuadricula lo pone el gap, no el margin */
+.catalogo .criatura {
+  margin-bottom: 0;
+}
+
 /* Modificaciones de las imagenes de cada tarjeta */
 img {
   max-width: 100%;
@@ -145,4 +163,13 @@ img {
   width: 100%;
   height: auto;
   aspect-ratio: 16 / 9;
+}
+
+/* Responsive: apartados que cambian segun el ancho de pantalla */
+
+/* A partir de 640 px (tablet) el catalogo reparte tarjetas en columnas */
+@media (width >= 640px) {
+  .catalogo {
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  }
 }
