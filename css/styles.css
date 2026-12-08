@@ -40,6 +40,17 @@ a {
   color: var(--color-primario);
 }
 
+/* Cualquier enlace se subraya al pasar el raton */
+a:hover {
+  text-decoration: underline;
+}
+
+/* Cualquier enlace navegable con teclado, foco visible */
+a:focus-visible {
+  outline: 3px solid var(--color-primario);
+  outline-offset: 2px;
+}
+
 /* Los titulos, con la tipografia pixel del juego */
 h1,
 h2,
@@ -136,6 +147,7 @@ y aparece arriba para poder pulsarlo y saltar directo al contenido */
   padding: 1rem;
   border: 3px solid var(--color-primario);
   margin-bottom: 1.5rem;
+  transition: transform 0.2s, box-shadow 0.2s;
 }
 
 /* Borde y fondo suave segun el tipo de cada tarjeta */
@@ -157,6 +169,12 @@ y aparece arriba para poder pulsarlo y saltar directo al contenido */
 .criatura--jefe {
   border-color: var(--color-jefe);
   background-color: color-mix(in srgb, var(--color-jefe) 12%, var(--color-fondo));
+}
+
+/* La tarjeta se eleva al pasar el raton */
+.criatura:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px color-mix(in srgb, var(--color-texto) 20%, transparent);
 }
 
 /* La cuadricula del catalogo: las tarjetas se reparten segun el ancho */
