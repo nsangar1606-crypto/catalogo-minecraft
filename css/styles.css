@@ -401,6 +401,28 @@ img {
   font-size: 0.9em;
 }
 
+/* La tabla de la conversion, igual que la de botines */
+.conversion {
+  border-collapse: collapse;
+}
+
+.conversion th,
+.conversion td {
+  border: 1px solid var(--color-primario);
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+
+.conversion thead th {
+  background-color: var(--color-primario);
+  color: var(--color-fondo);
+}
+
+.conversion caption {
+  padding-bottom: 0.5rem;
+  font-weight: bold;
+}
+
 /* El pie, una banda tintada en el borde inferior */
 .pie {
   margin-top: 2rem;

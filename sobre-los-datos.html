@@ -118,7 +118,10 @@
         <p class="contenido__texto">Para poder verlo mejor aún, lo vamos a representar en una tabla</p>
         <table class="conversion">
             <caption>Cómo he convertido los campos del JSON</caption>
+            <thead>
             <tr><th scope="col">Campo del JSON</th><th scope="col">Elemento del HTML</th></tr>
+            </thead>
+            <tbody>
             <tr><td>name</td><td>título de la ficha (h1) y título de la pestaña</td></tr>
             <tr><td>hp</td><td>par "Salud: 20 HP" del dl de datos clave</td></tr>
             <tr><td>damage.*</td><td>el dd del daño con sus tres dificultades</td></tr>
@@ -128,6 +131,7 @@
             <tr><td>drops</td><td>la tabla de botines con sus probabilidades y objetos</td></tr>
             <tr><td>behavior</td><td>el dd del comportamiento</td></tr>
             <tr><td>weaknesses</td><td>la lista de debilidades</td></tr>
+            </tbody>
         </table>
     </main>
     <footer class="pie">
