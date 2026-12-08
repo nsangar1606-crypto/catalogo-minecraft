@@ -91,9 +91,17 @@ y aparece arriba para poder pulsarlo y saltar directo al contenido */
   padding: 0.5rem 1rem;
 }
 
+/* El titulo de la web, claro y con la tipografia pixel, como un logo del juego */
+.cabecera__titulo {
+  color: var(--color-codigo-texto);
+  font-family: var(--fuente-titulos);
+  font-size: 1.25rem;
+}
+
 /* Empezamos a cambiar las clases, aquí el menú de navegación */
 .menu__lista {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   /* espaciado entre las listas del menú */
   gap: 1.5rem;
@@ -105,8 +113,9 @@ y aparece arriba para poder pulsarlo y saltar directo al contenido */
 
 /* Cambiamos ya los enlaces del menú de navegación*/
 .menu__enlace {
-/* Quitamos las lineas que subrayan los enlaces */
+/* Quitamos las lineas que subrayan los enlaces, y en claro sobre la tierra */
   text-decoration: none;
+  color: var(--color-codigo-texto);
 }
 
 /* Regla, basicamente lo que hacemos aqui es que cuando pase el ratón el botón cambie 
@@ -118,18 +127,28 @@ y aparece arriba para poder pulsarlo y saltar directo al contenido */
 
 /* Misma regla de antes, pero para los que navegan por teclado*/
 .menu__enlace:focus-visible {
-  outline: 3px solid var(--color-primario);
+  outline: 3px solid var(--color-codigo-texto);
   outline-offset: 4px;
 }
 
 /* hacemos cambios en la cabecera */
 .cabecera {
   display: flex;
-  justify-content: space-between;
+  /* En movil, el titulo encima y el menu debajo */
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.5rem;
   /* alineamos los items al centro */
   align-items: center;
-/* Añadimos relleno entre el borde y el contenido. 1 rem (16 px) 2 rem (32 px)*/
-  padding: 1rem 2rem;
+  /* El bloque de tierra, visto por su parte de abajo y oscurecido
+  con blend-mode para que el texto claro cumpla contraste */
+  background-image: url("../assets/img/dirt_block.jpg");
+  background-size: cover;
+  background-position: center bottom;
+  background-color: var(--color-codigo-fondo);
+  background-blend-mode: multiply;
+/* Añadimos relleno entre el borde y el contenido (el extra vuelve en pantallas anchas) */
+  padding: 1rem;
 }
 
 /* Empezamos cambios en el contenido principal */
@@ -528,6 +547,15 @@ img {
 /* El padding extra del contenido vuelve en pantallas anchas */
 @media (width >= 640px) {
   .contenido {
+    padding: 1rem 2rem;
+  }
+}
+
+/* La cabecera en fila, titulo a un lado y menu al otro */
+@media (width >= 640px) {
+  .cabecera {
+    flex-direction: row;
+    justify-content: space-between;
     padding: 1rem 2rem;
   }
 }
