@@ -25,6 +25,21 @@ a {
   color: var(--color-primario);
 }
 
+/* Enlace de salto al contenido: lo ocultamos de la pantalla para que no moleste
+a quien usa el ratón, pero si navegas con teclado y le das al Tab, recibe el foco
+y aparece arriba para poder pulsarlo y saltar directo al contenido */
+.enlace-salto {
+  position: absolute;
+  left: -9999px;
+}
+
+.enlace-salto:focus-visible {
+  left: 0;
+  background-color: var(--color-primario);
+  color: var(--color-fondo);
+  padding: 0.5rem 1rem;
+}
+
 /* Empezamos a cambiar las clases, aquí el menú de navegación */
 .menu__lista {
   display: flex;
