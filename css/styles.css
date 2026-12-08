@@ -96,6 +96,7 @@ y aparece arriba para poder pulsarlo y saltar directo al contenido */
   color: var(--color-codigo-texto);
   font-family: var(--fuente-titulos);
   font-size: 1.25rem;
+  text-decoration: none;
 }
 
 /* Empezamos a cambiar las clases, aquí el menú de navegación */
