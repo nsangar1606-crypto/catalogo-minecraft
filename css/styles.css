@@ -32,6 +32,7 @@ body {
   background-color: var(--color-fondo);
 color:var(--color-texto);
   font-family: var(--fuente-texto);
+  line-height: 1.6;
 }
 
 /* Cambios en el selector la etiqueta (los enlaces generales)*/
@@ -44,6 +45,19 @@ h1,
 h2,
 h3 {
   font-family: var(--fuente-titulos);
+}
+
+/* Tamano de cada nivel de titulo, de mayor a menor */
+h1 {
+  font-size: 1.75rem;
+}
+
+h2 {
+  font-size: 1.4rem;
+}
+
+h3 {
+  font-size: 1.125rem;
 }
 
 /* Enlace de salto al contenido: lo ocultamos de la pantalla para que no moleste
@@ -360,5 +374,20 @@ img {
   .comparativa tfoot {
     background-color: color-mix(in srgb, var(--color-primario) 12%, var(--color-fondo));
     font-weight: bold;
+  }
+}
+
+/* Titulos mas grandes en pantallas anchas */
+@media (width >= 768px) {
+  h1 {
+    font-size: 2.25rem;
+  }
+
+  h2 {
+    font-size: 1.75rem;
+  }
+
+  h3 {
+    font-size: 1.25rem;
   }
 }
