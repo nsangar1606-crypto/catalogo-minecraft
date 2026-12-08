@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Catálogo de Mobs de Minecraft</title>
+    <link>https://nsangar1606-crypto.github.io/catalogo-minecraft/</link>
+    <description>Catálogo de criaturas de Minecraft con datos reales de la API Astroworld: cada mob del catálogo se anuncia en este canal.</description>
+    <language>es</language>
+    <lastBuildDate>Tue, 08 Dec 2026 19:30:00 +0100</lastBuildDate>
+    <item>
+      <title>Vaca</title>
+      <link>https://nsangar1606-crypto.github.io/catalogo-minecraft/catalogo.html</link>
+      <guid>https://nsangar1606-crypto.github.io/catalogo-minecraft/catalogo.html#vaca</guid>
+      <description>Pacífica y de las más comunes del Overworld: 10 HP de salud y experiencia mínima al derrotarla. La encuentras en el catálogo.</description>
+      <pubDate>Tue, 08 Dec 2026 19:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Oveja</title>
+      <link>https://nsangar1606-crypto.github.io/catalogo-minecraft/catalogo.html</link>
+      <guid>https://nsangar1606-crypto.github.io/catalogo-minecraft/catalogo.html#oveja</guid>
+      <description>La más mansa del catálogo: 8 HP de salud, lana para todos y vida tranquila en las praderas.</description>
+      <pubDate>Tue, 08 Dec 2026 19:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Camello</title>
+      <link>https://nsangar1606-crypto.github.io/catalogo-minecraft/catalogo.html</link>
+      <guid>https://nsangar1606-crypto.github.io/catalogo-minecraft/catalogo.html#camello</guid>
+      <description>El más alto de los pacíficos: 32 HP de salud y paseos por el desierto.</description>
+      <pubDate>Tue, 08 Dec 2026 19:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Axolotl</title>
+      <link>https://nsangar1606-crypto.github.io/catalogo-minecraft/fichas/axolotl.html</link>
+      <guid>https://nsangar1606-crypto.github.io/catalogo-minecraft/fichas/axolotl.html</guid>
+      <description>La criatura más adorable del catálogo: 14 HP, vive en las Cuevas Exuberantes y otorga Regeneración a quien le ayuda a combatir. Su ficha completa está en el sitio.</description>
+      <pubDate>Tue, 08 Dec 2026 19:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Enderman</title>
+      <link>https://nsangar1606-crypto.github.io/catalogo-minecraft/catalogo.html</link>
+      <guid>https://nsangar1606-crypto.github.io/catalogo-minecraft/catalogo.html#enderman</guid>
+      <description>Neutral de 40 HP: no molesta si no lo miras, pero al contacto visual se teletransporta y ataca.</description>
+      <pubDate>Tue, 08 Dec 2026 19:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Abeja</title>
+      <link>https://nsangar1606-crypto.github.io/catalogo-minecraft/catalogo.html</link>
+      <guid>https://nsangar1606-crypto.github.io/catalogo-minecraft/catalogo.html#abeja</guid>
+      <description>Pacífica hasta que la provocas: 10 HP, polen para los cultivos y aguijón de 3 puntos en difícil.</description>
+      <pubDate>Tue, 08 Dec 2026 19:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Zombie</title>
+      <link>https://nsangar1606-crypto.github.io/catalogo-minecraft/catalogo.html</link>
+      <guid>https://nsangar1606-crypto.github.io/catalogo-minecraft/catalogo.html#zombie</guid>
+      <description>Camina hacia ti de noche: 20 HP y daño que crece con la dificultad hasta 4 puntos.</description>
+      <pubDate>Tue, 08 Dec 2026 19:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Esqueleto</title>
+      <link>https://nsangar1606-crypto.github.io/catalogo-minecraft/catalogo.html</link>
+      <guid>https://nsangar1606-crypto.github.io/catalogo-minecraft/catalogo.html#esqueleto</guid>
+      <description>20 HP y arco: dispara flechas desde lejos, así que mejor acercarse con prisa y con escudo.</description>
+      <pubDate>Tue, 08 Dec 2026 19:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Creeper</title>
+      <link>https://nsangar1606-crypto.github.io/catalogo-minecraft/fichas/creeper.html</link>
+      <guid>https://nsangar1606-crypto.github.io/catalogo-minecraft/fichas/creeper.html</guid>
+      <description>El más temible del catálogo: explota tras una mecha de 1,5 segundos, con 20 HP y hasta 64 puntos de daño en difícil. Su ficha completa está en el sitio.</description>
+      <pubDate>Tue, 08 Dec 2026 19:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Evocador</title>
+      <link>https://nsangar1606-crypto.github.io/catalogo-minecraft/catalogo.html</link>
+      <guid>https://nsangar1606-crypto.github.io/catalogo-minecraft/catalogo.html#evocador</guid>
+      <description>Hostil de 24 HP de las mansiones del bosque: invoca colmillos y vórtices para atacar.</description>
+      <pubDate>Tue, 08 Dec 2026 19:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Guardián Anciano</title>
+      <link>https://nsangar1606-crypto.github.io/catalogo-minecraft/catalogo.html</link>
+      <guid>https://nsangar1606-crypto.github.io/catalogo-minecraft/catalogo.html#guardian-anciano</guid>
+      <description>El jefe de los templos oceánicos: 80 HP, láser con puntería fija y minado lento de castigo.</description>
+      <pubDate>Tue, 08 Dec 2026 19:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Piglin Bruto</title>
+      <link>https://nsangar1606-crypto.github.io/catalogo-minecraft/catalogo.html</link>
+      <guid>https://nsangar1606-crypto.github.io/catalogo-minecraft/catalogo.html#piglin-bruto</guid>
+      <description>Fuerza bruta del Nether: 50 HP, no acepta oro y solo entiende de combate.</description>
+      <pubDate>Tue, 08 Dec 2026 19:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Warden</title>
+      <link>https://nsangar1606-crypto.github.io/catalogo-minecraft/catalogo.html</link>
+      <guid>https://nsangar1606-crypto.github.io/catalogo-minecraft/catalogo.html#warden</guid>
+      <description>El más duro del catálogo: 500 HP y ciego — te detecta por el sonido y golpes que causan hasta 45 puntos en difícil.</description>
+      <pubDate>Tue, 08 Dec 2026 19:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Wither</title>
+      <link>https://nsangar1606-crypto.github.io/catalogo-minecraft/catalogo.html</link>
+      <guid>https://nsangar1606-crypto.github.io/catalogo-minecraft/catalogo.html#wither</guid>
+      <description>Jefe construido con arena de almas: 300 HP, vuela destrozando bloques y sueltan su estrella al vencerlo.</description>
+      <pubDate>Tue, 08 Dec 2026 19:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Ender Dragon</title>
+      <link>https://nsangar1606-crypto.github.io/catalogo-minecraft/fichas/ender-dragon.html</link>
+      <guid>https://nsangar1606-crypto.github.io/catalogo-minecraft/fichas/ender-dragon.html</guid>
+      <description>El jefe final: 200 HP, aliento persistente y la mayor recompensa del juego, 12 000 XP. Su ficha completa está en el sitio.</description>
+      <pubDate>Tue, 08 Dec 2026 19:30:00 +0100</pubDate>
+    </item>
+  </channel>
+</rss>
