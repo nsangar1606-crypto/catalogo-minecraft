@@ -129,8 +129,8 @@ y aparece arriba para poder pulsarlo y saltar directo al contenido */
 
 /* Empezamos cambios en el contenido principal */
 .contenido {
-  /* Misma idea que la cabecera */
-  padding: 1rem 2rem;
+  /* Misma idea que la cabecera, aunque en movil compacto: el padding extra vuelve desde 640 px */
+  padding: 1rem;
   /* Añadimos reglas para que cuando se vea desde una pantalla grande, no se expanda
   todo el contenido */
   max-width: 60rem;
@@ -325,6 +325,23 @@ img {
   background-color: color-mix(in srgb, var(--color-pacifico) 12%, var(--color-fondo));
 }
 
+/* El pie, una banda tintada en el borde inferior */
+.pie {
+  margin-top: 2rem;
+  padding: 1.5rem 2rem;
+  border-top: 2px solid var(--color-primario);
+  background-color: color-mix(in srgb, var(--color-primario) 8%, var(--color-fondo));
+}
+
+.pie__texto {
+  margin: 0.25rem 0;
+  font-size: 0.9rem;
+}
+
+.pie__enlace {
+  font-weight: bold;
+}
+
 /* Responsive: apartados que cambian segun el ancho de pantalla */
 
 /* A partir de 640 px (tablet) el catalogo reparte tarjetas en columnas */
@@ -407,5 +424,12 @@ img {
 
   h3 {
     font-size: 1.25rem;
+  }
+}
+
+/* El padding extra del contenido vuelve en pantallas anchas */
+@media (width >= 640px) {
+  .contenido {
+    padding: 1rem 2rem;
   }
 }
