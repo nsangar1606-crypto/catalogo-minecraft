@@ -165,6 +165,45 @@ img {
   aspect-ratio: 16 / 9;
 }
 
+/* La tabla comparativa en movil: cada fila se convierte en una tarjeta */
+.comparativa thead {
+  display: none;
+}
+
+.comparativa tr {
+  display: block;
+  padding: 1rem;
+  border: 3px solid var(--color-primario);
+  background-color: color-mix(in srgb, var(--color-primario) 8%, var(--color-fondo));
+  margin-bottom: 1rem;
+}
+
+/* El nombre de la criatura es el titulo de su tarjeta */
+.comparativa tbody th {
+  display: block;
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  text-align: left;
+}
+
+.comparativa td {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+/* Cada dato lleva delante el texto de su atributo data-etiqueta */
+.comparativa td::before {
+  content: attr(data-etiqueta);
+  color: var(--color-primario);
+  font-weight: bold;
+}
+
+/* El guion del tipo del resumen no aporta nada dentro de la tarjeta */
+.comparativa tfoot td:nth-of-type(1) {
+  display: none;
+}
+
 /* Responsive: apartados que cambian segun el ancho de pantalla */
 
 /* A partir de 640 px (tablet) el catalogo reparte tarjetas en columnas */
@@ -202,4 +241,14 @@ img {
   .ficha__tabla {
     grid-column: 1 / -1;
   }
+}
+
+/* A partir de 640 px la comparativa vuelve a ser una tabla de verdad */
+@media (width >= 640px) {
+  .comparativa thead { display: revert; }
+  .comparativa tr { display: revert; padding: 0; border: 0; margin: 0; background: revert; }
+  .comparativa tbody th { display: revert; font-size: 1rem; margin: 0; text-align: revert; }
+  .comparativa td { display: revert; justify-content: normal; gap: 0; }
+  .comparativa td::before { content: none; }
+  .comparativa tfoot td:nth-of-type(1) { display: revert; }
 }
