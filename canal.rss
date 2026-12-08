@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
+    <atom:link href="https://nsangar1606-crypto.github.io/catalogo-minecraft/canal.rss" rel="self" type="application/rss+xml" />
     <title>Catálogo de Mobs de Minecraft</title>
     <link>https://nsangar1606-crypto.github.io/catalogo-minecraft/</link>
     <description>Catálogo de criaturas de Minecraft con datos reales de la API Astroworld: cada mob del catálogo se anuncia en este canal.</description>
