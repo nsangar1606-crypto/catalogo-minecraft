@@ -242,6 +242,41 @@ img {
   box-sizing: border-box;
 }
 
+/* El boton de envio, con los colores del sitio */
+.formulario__boton {
+  background-color: var(--color-primario);
+  color: var(--color-fondo);
+  border: 3px solid var(--color-primario);
+  border-radius: 0.5rem;
+  padding: 0.75rem 2rem;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Al pasar el raton, el boton intercambia sus colores */
+.formulario__boton:hover {
+  background-color: var(--color-fondo);
+  color: var(--color-primario);
+}
+
+/* Estados de los campos: foco, valido e invalido */
+.formulario__campo:focus-visible {
+  outline: 3px solid var(--color-primario);
+  outline-offset: 2px;
+}
+
+/* Solo se pintan cuando el usuario ya ha interactuado con el campo */
+.formulario__campo:user-invalid {
+  border-color: var(--color-hostil);
+}
+
+/* El fondo tintado hace visible el verde tambien de noche */
+.formulario__campo:user-valid {
+  border-color: var(--color-pacifico);
+  background-color: color-mix(in srgb, var(--color-pacifico) 12%, var(--color-fondo));
+}
+
 /* Responsive: apartados que cambian segun el ancho de pantalla */
 
 /* A partir de 640 px (tablet) el catalogo reparte tarjetas en columnas */
