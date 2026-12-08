@@ -165,3 +165,13 @@ El color primario me dio la mejor prueba: lo cambié **dos veces** durante la fa
 - **Tráiler de la portada:** el oficial del canal *Minecraft* de Mojang en YouTube.
 - Minecraft y sus contenidos son de Mojang Synergies / Microsoft.
 
+## Cierre
+
+**Lenguajes y estándares.** En el repositorio conviven cuatro lenguajes: el **HTML5** del contenido (estándar vivo mantenido por el **WHATWG**), el **CSS** de la presentación (nivel 3 y siguientes, estandarizado por el **W3C**), el **JSON** de los datos de la API (especificado en la RFC 8259 por el **IETF**) y el **XML 1.0** del canal de sindicación (W3C), que en este proyecto sigue **RSS 2.0**, la versión congelada del formato cuya especificación mantiene el **RSS Advisory Board**.
+
+**HTML de antes y de ahora.** Una decisión de marcado que lo resume es la fecha del tráiler en la portada: va en un `<time datetime="2025-12-09">9 de diciembre de 2025</time>`. En HTML 4.01 o XHTML 1.0 ese elemento no existía: la fecha habría sido texto suelto o un `<span class="fecha">`, indistinguible para las máquinas de cualquier otro texto. Con `<time>`, la máquina lee `datetime` (una fecha exacta y comparable) mientras el lector ve el texto amable, sin perder nada de presentación ni de semántica.
+
+**Sindicación.** Elegí **RSS 2.0** por ser el formato clásico, simple y compatible con cualquier lector: un `<channel>` y una `<item>` por criatura con su nombre, su enlace, un resumen y su fecha en formato RFC 822. El validador del W3C dio el canal por válido ([resultado](http://validator.w3.org/feed/check.cgi?url=https%3A//nsangar1606-crypto.github.io/catalogo-minecraft/canal.rss)) y la portada lo anuncia con `<link rel="alternate">` para que los lectores lo descubran solos. Tiene sentido suscribirse para cualquiera interesado en el catálogo — compañeros, profesora o aficionados —: el lector avisa solo cada vez que se añade un mob nuevo, sin cuentas ni correos. En la captura se ve el canal funcionando en **Inoreader**, con sus 15 entradas a la espera:
+
+![El canal del catálogo funcionando en el lector Inoreader, con sus 15 entradas](capturas/captura_lector_rss.png)
+
