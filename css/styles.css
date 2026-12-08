@@ -204,6 +204,44 @@ img {
   display: none;
 }
 
+/* El formulario: grupos, etiquetas y campos */
+.formulario__grupo {
+  border: 2px solid var(--color-primario);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  background-color: color-mix(in srgb, var(--color-primario) 6%, var(--color-fondo));
+}
+
+.formulario__leyenda {
+  font-weight: bold;
+  color: var(--color-primario);
+  padding: 0 0.5rem;
+}
+
+.formulario__nota {
+  font-size: 0.9rem;
+}
+
+.formulario__etiqueta {
+  display: block;
+  font-weight: bold;
+  margin: 0.75rem 0 0.25rem;
+}
+
+/* Con selectores de atributos: el campo grande para todos menos los checkbox */
+.formulario__campo:not([type="checkbox"]) {
+  display: block;
+  width: 100%;
+  padding: 0.5rem;
+  border: 2px solid var(--color-primario);
+  border-radius: 0.25rem;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  font: inherit;
+  box-sizing: border-box;
+}
+
 /* Responsive: apartados que cambian segun el ancho de pantalla */
 
 /* A partir de 640 px (tablet) el catalogo reparte tarjetas en columnas */
