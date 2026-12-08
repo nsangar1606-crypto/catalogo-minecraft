@@ -1,9 +1,3 @@
-/* La tipografia de los titulos, autoalojada en assets/fonts */
-@font-face {
-  font-family: "Minecraft";
-  src: local("Minecraft"), url("../assets/fonts/minecraft.ttf") format("truetype");
-}
-
 /* Modo claro */
 :root {
   --color-fondo: #f3eede;
@@ -15,7 +9,7 @@
   --color-hostil: #b03a2e;
   --color-jefe: #7b4fa2;
   /* Tipografias del sitio: pixel para titulos, redondeada para el texto */
-  --fuente-titulos: "Minecraft", sans-serif;
+  --fuente-titulos: "Pixelify Sans", sans-serif;
   --fuente-texto: "Nunito", sans-serif;
 }
 
