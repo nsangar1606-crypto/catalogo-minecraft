@@ -81,6 +81,11 @@ Cabe recalcar que esta tabla es para poder ver de forma más ordenada todos los 
 3. **En las fichas la navegación no lleva `aria-current`.** En las páginas de la raíz, el enlace de la página actual va marcado, pero las fichas no están en el menú y he decidido no utilizar `aria-current` porque en el caso de haberlo utilizado, marcaría en cualquiera de las fichas como "página actual" o "catálogo" cuando realmente no es así. 
 4. **Los nombres: traducidos con criterio.** Traducí al español los nombres de las criaturas (vaca, oveja, camello...), excepto los que la comunidad usa en inglés (Creeper, Enderman, Warden, Wither, Ender Dragon...).
 
+## Decisiones de diseño (Fase 2)
+
+1. **Las tarjetas de criatura son un único bloque BEM, no tres.** Al empezar el CSS, las tres tarjetas destacadas de la portada tenían las clases `criatura1`, `criatura2` y `criatura3`, que describen la posición que ocupan y no lo que son. Las unifiqué en el bloque `criatura`, con sus elementos (`criatura__titulo`, `criatura__imagen`, `criatura__datos`, `criatura__etiqueta`, `criatura__valor`...) y tres modificadores que salen del campo `type` de la API: `criatura--pacifico`, `criatura--hostil` y `criatura--jefe`. Así una sola regla viste a las tres tarjetas de la portada y el mismo bloque servirá para las 15 del catálogo sin repetir nada. Y si más adelante quiero que cada tipo lleve su propio color de borde, solo añadiré reglas a los modificadores, sin tocar el bloque ni el HTML.
+2. **El enlace de salto se oculta y aparece con el foco.** El enlace «Ir al contenido principal» va fuera de la pantalla (`left: -9999px`) para no molestar a quien usa el ratón, pero al pulsar Tab recibe el foco (`:focus-visible`, que solo responde al teclado) y aparece arriba con los colores invertidos de las variables. Es el patrón que Lighthouse y WAVE reconocen como correcto y hace que navegar con teclado empiece por el contenido y no por el menú.
+
 ## Validación
 
 He pasado las 8 páginas del sitio por el validador HTML del W3C ([validator.w3.org](https://validator.w3.org)), subiendo cada fichero desde el disco local.

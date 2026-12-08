@@ -96,13 +96,13 @@ y aparece arriba para poder pulsarlo y saltar directo al contenido */
   con el auto, el navegador reparte el espacio sobrante a partes iguales a los dos lados. */
 }
 
-/* Aplicamos las siguientes reglas a las 3 criaturas a la vez, separandolo con comas.
-  En resumen, creamos un borde que tiene grosor y color, usamos padding para evitar que
-  el contenido choque con el borde, y usamos el margin para crear espacio externo debajo
-  de cada tarjeta */
-.criatura1,
-.criatura2,
-.criatura3 {
+/* Regla del bloque criatura: viste a TODAS las tarjetas de criatura (las 3 de la portada
+  y las 15 del catálogo) porque el bloque describe lo que es, no la posición que ocupa.
+  Creamos un borde que tiene grosor y color, usamos padding para evitar que el contenido
+  choque con el borde, y usamos el margin para crear espacio externo debajo de cada tarjeta.
+  Los modificadores (criatura--pacifico, criatura--hostil, criatura--jefe) salen del campo
+  type de la API: más adelante nos dejarán dar a cada tipo su propio color sin repetir nada */
+.criatura {
   padding: 1rem;
   border: 3px solid var(--color-primario);
   margin-bottom: 1.5rem;
