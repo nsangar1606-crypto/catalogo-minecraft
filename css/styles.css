@@ -1,3 +1,9 @@
+/* La tipografia de los titulos, autoalojada en assets/fonts */
+@font-face {
+  font-family: "Minecraft";
+  src: local("Minecraft"), url("../assets/fonts/minecraft.ttf") format("truetype");
+}
+
 /* Modo claro */
 :root {
   --color-fondo: #f3eede;
@@ -8,6 +14,9 @@
   --color-neutral: #b8860b;
   --color-hostil: #b03a2e;
   --color-jefe: #7b4fa2;
+  /* Tipografias del sitio: pixel para titulos, redondeada para el texto */
+  --fuente-titulos: "Minecraft", sans-serif;
+  --fuente-texto: "Nunito", sans-serif;
 }
 
 /* Modo oscuro */
@@ -28,11 +37,19 @@
 body {
   background-color: var(--color-fondo);
 color:var(--color-texto);
+  font-family: var(--fuente-texto);
 }
 
 /* Cambios en el selector la etiqueta (los enlaces generales)*/
 a {
   color: var(--color-primario);
+}
+
+/* Los titulos, con la tipografia pixel del juego */
+h1,
+h2,
+h3 {
+  font-family: var(--fuente-titulos);
 }
 
 /* Enlace de salto al contenido: lo ocultamos de la pantalla para que no moleste
