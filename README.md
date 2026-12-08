@@ -2,6 +2,8 @@
 
 Proyecto de Lenguajes de Marcas: una web en español sobre los Mobs (criaturas) de Minecraft, usando datos reales de una API pública gratuita. 
 
+🌐 **El sitio publicado:** <https://nsangar1606-crypto.github.io/catalogo-minecraft/>
+
 ## La API que he elegido
 
 - **Nombre:** Astroworld API 
@@ -141,6 +143,11 @@ He pasado las 8 páginas del sitio por el validador HTML del W3C ([validator.w3.
 | fichas/ender-dragon.html | sin errores |
 
 La hoja de estilos pasó por el [validador de CSS del W3C](https://jigsaw.w3.org/css-validator/) (subiendo el fichero, porque el sitio aún no estaba publicado): **0 errores**, con 3 avisos por usar `var()`, el validador no comprueba estáticamente las variables CSS, justamente lo que se busca al definirlas. En este caso los avisos están justificados.
+
+Ya publicado, revalidé por URI — estos enlaces revalidan el resultado en vivo:
+
+- Validación CSS: [resultados para `css/styles.css`](https://jigsaw.w3.org/css-validator/validator?uri=https%3A%2F%2Fnsangar1606-crypto.github.io%2Fcatalogo-minecraft%2Fcss%2Fstyles.css&profile=css3svg&usermedium=all&warning=1&lang=es)
+- Validación HTML: [resultados para `index.html`](https://validator.w3.org/nu/?doc=https%3A%2F%2Fnsangar1606-crypto.github.io%2Fcatalogo-minecraft%2Findex.html) (en las demás páginas, igual cambiando el nombre del fichero en el enlace)
 
 ## Accesibilidad
 
