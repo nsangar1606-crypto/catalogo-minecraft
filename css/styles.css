@@ -325,6 +325,40 @@ img {
   background-color: color-mix(in srgb, var(--color-pacifico) 12%, var(--color-fondo));
 }
 
+/* Los datos de la ficha, presentados como una tabla de pares nombre-valor */
+.ficha__datos {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.25rem 1rem;
+  border: 2px solid var(--color-primario);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  background-color: color-mix(in srgb, var(--color-primario) 6%, var(--color-fondo));
+}
+
+.ficha__etiqueta {
+  font-weight: bold;
+}
+
+.ficha__valor {
+  margin: 0;
+}
+
+/* Los datos de las tarjetas, alineados igual pero sin caja */
+.criatura__datos {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.25rem 0.75rem;
+}
+
+.criatura__etiqueta {
+  font-weight: bold;
+}
+
+.criatura__valor {
+  margin: 0;
+}
+
 /* El pie, una banda tintada en el borde inferior */
 .pie {
   margin-top: 2rem;
