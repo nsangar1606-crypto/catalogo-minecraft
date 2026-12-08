@@ -173,3 +173,33 @@ img {
     grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
   }
 }
+
+/* A partir de 768 px (tablet apaisada) la ficha se reparte en dos columnas */
+@media (width >= 768px) {
+  .ficha {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 1rem 2rem;
+  }
+
+  /* La imagen cruza las filas de la cabecera, sin agrandarse mas de su tamano */
+  .ficha__imagen {
+    grid-row: 1 / span 3;
+    justify-self: start;
+  }
+
+  /* Nombre, descripcion y datos van a la columna derecha */
+  .ficha__nombre,
+  .ficha__descripcion,
+  .ficha__datos {
+    grid-column: 2;
+  }
+
+  /* Las secciones cruzan el ancho completo de la ficha */
+  .ficha__subtitulo,
+  .ficha__texto,
+  .ficha__lista,
+  .ficha__tabla {
+    grid-column: 1 / -1;
+  }
+}
