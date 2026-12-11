@@ -160,7 +160,7 @@ El color primario me dio la mejor prueba: lo cambié **dos veces** durante la fa
 
 ## Créditos y atribución
 
-- **Datos de criaturas:** [Powered by Astroworld API](https://api.astroworldmc.com) — enlace visible en el pie de todas las páginas.
+- **Datos de criaturas:** [Powered by Astroworld API](https://api.astroworldmc.com) enlace visible en el pie de todas las páginas.
 - **Imágenes del juego:** Mojang, vía [minecraft.wiki](https://minecraft.wiki).
 - **Tráiler de la portada:** el oficial del canal *Minecraft* de Mojang en YouTube.
 - Minecraft y sus contenidos son de Mojang Synergies / Microsoft.
