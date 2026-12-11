@@ -17,7 +17,7 @@ Proyecto de Lenguajes de Marcas: una web en español sobre los Mobs (criaturas) 
 
 - Es gratis y no requiere registro.
 - Límite de 100 peticiones por minuto por IP.
-- Exige un enlace visible en las páginas que usan sus datos: [Powered by Astroworld API](https://api.astroworldmc.com) — lo llevará el pie de todas las páginas.
+- Exige un enlace visible en las páginas que usan sus datos: [Powered by Astroworld API](https://api.astroworldmc.com)  lo llevará el pie de todas las páginas.
 - El **código** de la API está publicado como software libre con **licencia MIT**, basicamente la podemos leer y reutilizar en su GitHub. Los **datos** que uso se amoldan a las condiciones de arriba. 
 
 ## Peticiones que he hecho
@@ -144,7 +144,7 @@ He pasado las 8 páginas del sitio por el validador HTML del W3C ([validator.w3.
 
 La hoja de estilos pasó por el [validador de CSS del W3C](https://jigsaw.w3.org/css-validator/) (subiendo el fichero, porque el sitio aún no estaba publicado): **0 errores**, con 3 avisos por usar `var()`, el validador no comprueba estáticamente las variables CSS, justamente lo que se busca al definirlas. En este caso los avisos están justificados.
 
-Ya publicado, revalidé por URI — estos enlaces revalidan el resultado en vivo:
+Ya publicado, revalidé por URI  estos enlaces revalidan el resultado en vivo:
 
 - Validación CSS: [resultados para `css/styles.css`](https://jigsaw.w3.org/css-validator/validator?uri=https%3A%2F%2Fnsangar1606-crypto.github.io%2Fcatalogo-minecraft%2Fcss%2Fstyles.css&profile=css3svg&usermedium=all&warning=1&lang=es)
 - Validación HTML: [resultados para `index.html`](https://validator.w3.org/nu/?doc=https%3A%2F%2Fnsangar1606-crypto.github.io%2Fcatalogo-minecraft%2Findex.html) (en las demás páginas, igual cambiando el nombre del fichero en el enlace)
@@ -171,7 +171,7 @@ El color primario me dio la mejor prueba: lo cambié **dos veces** durante la fa
 
 **HTML de antes y de ahora.** Una decisión de marcado que lo resume es la fecha del tráiler en la portada: va en un `<time datetime="2025-12-09">9 de diciembre de 2025</time>`. En HTML 4.01 o XHTML 1.0 ese elemento no existía: la fecha habría sido texto suelto o un `<span class="fecha">`, indistinguible para las máquinas de cualquier otro texto. Con `<time>`, la máquina lee `datetime` (una fecha exacta y comparable) mientras el lector ve el texto amable, sin perder nada de presentación ni de semántica.
 
-**Sindicación.** Elegí **RSS 2.0** por ser el formato clásico, simple y compatible con cualquier lector: un `<channel>` y una `<item>` por criatura con su nombre, su enlace, un resumen y su fecha en formato RFC 822. El validador del W3C dio el canal por válido ([resultado](http://validator.w3.org/feed/check.cgi?url=https%3A//nsangar1606-crypto.github.io/catalogo-minecraft/canal.rss)) y la portada lo anuncia con `<link rel="alternate">` para que los lectores lo descubran solos. Tiene sentido suscribirse para cualquiera interesado en el catálogo — compañeros, profesora o aficionados —: el lector avisa solo cada vez que se añade un mob nuevo, sin cuentas ni correos. En la captura se ve el canal funcionando en **Inoreader**, con sus 15 entradas a la espera:
+**Sindicación.** Elegí **RSS 2.0** por ser el formato clásico, simple y compatible con cualquier lector: un `<channel>` y una `<item>` por criatura con su nombre, su enlace, un resumen y su fecha en formato RFC 822. El validador del W3C dio el canal por válido ([resultado](http://validator.w3.org/feed/check.cgi?url=https%3A//nsangar1606-crypto.github.io/catalogo-minecraft/canal.rss)) y la portada lo anuncia con `<link rel="alternate">` para que los lectores lo descubran solos. Tiene sentido suscribirse para cualquiera interesado en el catálogo  compañeros, profesora o aficionados : el lector avisa solo cada vez que se añade un mob nuevo, sin cuentas ni correos. En la captura se ve el canal funcionando en **Inoreader**, con sus 15 entradas a la espera:
 
 ![El canal del catálogo funcionando en el lector Inoreader, con sus 15 entradas](capturas/captura_lector_rss.png)
 
